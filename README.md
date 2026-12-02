@@ -4,8 +4,6 @@ Run [nnU-Net](https://github.com/MIC-DKFZ/nnUNet) models without nnU-Net.
 
 `nnunet-lite` converts a trained nnU-Net model into a small, self-contained **bundle** (`bundle.json` + `weights.safetensors`) and provides an inference API that reproduces nnU-Net's preprocessing, sliding-window prediction and resampling. Segmentations match nnU-Net within a small tolerance, with no `nnunetv2` dependency at inference time.
 
-It is a library for conversion and inference, not a serving platform: it makes no attempt at cloud deployment, queuing or orchestration.
-
 ## Why
 
 - **Independent of nnU-Net.** A bundle needs only PyTorch, NumPy, SciPy, nibabel and safetensors.
